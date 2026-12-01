@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-01
+
+### Changed
+
+- Generated `env.d.ts` declares an empty `Register` interface for `noofpi/runtime`, with a `remoteRoutes` placeholder for typing remote routes.
+
 ## [1.2.0] - 2026-11-25
 
 ### Added
