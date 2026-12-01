@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-02
+
+### Fixed
+
+- Generated `env.d.ts` is now a module (`export {};`), so its `noofpi/runtime` declaration augments the package instead of replacing it. Before, `useSession()` and the other runtime exports lost their types. The empty `Register` interface also carries an `eslint-disable` for `no-empty-object-type`.
+
 ## [2.0.0] - 2026-12-01
 
 ### Added
