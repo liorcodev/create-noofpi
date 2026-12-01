@@ -4,6 +4,17 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-01
+
+### Added
+
+- `--[no-]session` and an "Add sessions (securegeer)?" prompt: adds `securegeer` as a dependency, sets `session: true` in `noofpi.config.ts` and writes a random `NOOFPI_SESSION_SECRET` to `.env` (plus a placeholder in `.env.example`). Not available with the `github-pages` preset (default: off).
+
+### Changed
+
+- **Breaking:** the `docker` preset is split into `docker-node` and `docker-bun`, matching the new noofpi presets (`--preset docker` is no longer accepted). Both write `.output/Dockerfile`, for a Node or a Bun image.
+- Generated projects depend on `noofpi` `^3.0.0`.
+
 ## [1.2.1] - 2026-12-01
 
 ### Changed

@@ -18,7 +18,8 @@ create-noofpi <project-name> [options]
 --template <name>   starter (default) or minimal
 --fetch <mode>      lfetch (default), pfetch, dfetch or sfetch
 --url <url>         Remote doofpi API URL (pfetch, dfetch and sfetch)
---preset <name>     node (default), bun, docker, cloudflare-worker, cloudflare-pages
+--preset <name>     node (default), bun, docker-bun, docker-node, cloudflare-worker,
+                    cloudflare-pages
                     or github-pages (implies dfetch and no SSR)
 --pm <name>         bun, pnpm, yarn or npm (default: the one running create-noofpi)
 --port <port>       Dev server port (default: 3000)
@@ -27,13 +28,15 @@ create-noofpi <project-name> [options]
 --[no-]tailwind     Tailwind CSS (default: on)
 --[no-]ui           noofpi-ui components and theme.css (needs Tailwind, default: off)
 --[no-]images       sharp for optimized images with ?image imports (default: off)
+--[no-]session      Encrypted cookie sessions with securegeer and a generated secret
+                    (needs a server, not github-pages, default: off)
 --[no-]i18n         Typed i18n, locales in app/locales (default: off)
 --locales <list>    Comma separated locales, the first is the default (default: en)
 --[no-]eslint       ESLint config and lint script
 --[no-]prettier     Prettier config and format scripts
 --[no-]editor       .editorconfig and VS Code extension recommendations
 --[no-]test         Vitest setup
---[no-]docker       Dockerfile and .dockerignore (node, bun and docker presets)
+--[no-]docker       Dockerfile and .dockerignore (node, bun, docker-bun and docker-node presets)
 --[no-]ci           GitHub Actions workflow
 --[no-]install      Install dependencies after scaffolding
 --[no-]git          Run git init
@@ -51,7 +54,7 @@ Without a TTY or with `--yes`, install and git only run when asked for.
 ### Presets
 
 - `node`, `bun`: a server build. `bun` serves with `Bun.serve`.
-- `docker`: the `node` build plus a generated `.output/Dockerfile`.
+- `docker-node`, `docker-bun`: the `node` / `bun` build plus a generated `.output/Dockerfile` (Node or Bun image).
 - `cloudflare-worker`, `cloudflare-pages`: adds Wrangler, a `wrangler.json` and a `deploy` script.
 - `github-pages`: a client-only SPA. Forces `dfetch` and no SSR, and adds a Pages deploy workflow.
 
