@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-16
+
+### Added
+
+- With session guards, `app/composables/useAuth.ts` holds a commented `defineAuth()` example (`useAuth()` with `user`, `signIn` and `signOut`) to uncomment once the sign-in, sign-out and user routes exist.
+
+### Changed
+
+- With sessions, `server/doofpi.ts` (and the `zod` dependency) is generated in every fetch mode, not only `lfetch`, so there is a local API for signing in and out.
+
 ## [2.2.0] - 2026-12-16
 
 ### Fixed

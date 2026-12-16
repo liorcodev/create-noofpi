@@ -30,7 +30,7 @@ create-noofpi <project-name> [options]
 --[no-]images       sharp for optimized images with ?image imports (default: off)
 --[no-]session      Encrypted cookie sessions with securegeer and a generated secret
                     (needs a server, not github-pages, default: off)
---[no-]guards       sessionGuard and routeGuard middlewares for /dashboard/** (needs --session,
+--[no-]guards       sessionGuard, routeGuard and a useAuth example for /dashboard/** (needs --session,
                     default: off)
 --[no-]i18n         Typed i18n, locales in app/locales (default: off)
 --locales <list>    Comma separated locales, the first is the default (default: en)
