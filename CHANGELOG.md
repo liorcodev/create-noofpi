@@ -4,6 +4,27 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-16
+
+### Fixed
+
+- The Cloudflare presets' `tsconfig.json` now includes `worker-configuration.d.ts`; the replacement never matched the template before.
+
+### Added
+
+- With sessions, the generated `env.d.ts` has a `//session:` placeholder in `Register`, next to `//remoteRoutes:`, for typing the session.
+- `--[no-]guards` and an "Add session guards?" prompt, asked after the sessions one: writes `server/middleware/00-guard.ts` (`sessionGuard()`) and `app/middleware/auth.global.ts` (`routeGuard()`), both protecting `/dashboard/**` and redirecting to `/login`. Needs sessions (default: off).
+
+### Changed
+
+- Generated projects depend on `noofpi` `^5.0.0` (was `^4.0.0`).
+
+## [2.1.0] - 2026-12-06
+
+### Changed
+
+- Generated projects depend on `noofpi` `^4.0.0` (was `^3.0.0`).
+
 ## [2.0.1] - 2026-12-02
 
 ### Fixed
