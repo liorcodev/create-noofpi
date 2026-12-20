@@ -4,6 +4,15 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-20
+
+### Changed
+
+- `app/composables/useAuth.ts` is now generated with sessions, not only with session guards.
+- With `--pm bun`, `--prettier` uses the built-in `bun fmt` (`format` and `format:check` scripts, `[fmt]` in a generated `bunfig.toml`) instead of Prettier, so no `prettier` dependency, `.prettierrc` or `.prettierignore`.
+- With `--pm bun`, `--eslint` uses the built-in `bun lint`, configured in `bunfig.toml`. Vue files are linted by a second pass with `eslint.vue.config.js` (`vue-eslint-parser` and Babel), replacing `eslint.config.js`, `@eslint/js` and `typescript-eslint`.
+- With `--pm bun`, the VS Code recommendations no longer list the ESLint and Prettier extensions. Other package managers are unchanged, and `typecheck` still uses `vue-tsc`.
+
 ## [2.3.0] - 2026-12-16
 
 ### Added
